@@ -1,0 +1,17 @@
+.cash-flow .round-btns {
+    gap: 1px;
+    justify-content: flex-end;
+}
+
+.cash-flow .trend-report {
+    margin-bottom: 30px;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+/* Responsive code */
+@media only screen and(max-width: 1180px) {
+    .statistics-grid {
+        grid-template-columns: 100%;
+    }
+}
